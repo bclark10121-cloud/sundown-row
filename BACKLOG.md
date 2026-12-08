@@ -1,18 +1,23 @@
 # Sundown Row: backlog
 
-Updated 2026-12-05. BC decides the order. Plan: `ideas/n1/PLAN.md` at the repo root.
+Updated 2026-12-06. BC decides the order. Plan: `ideas/n1/PLAN.md` at the repo root.
 
 ## Done
 
 - 2026-12-05: reference review, name check, MVP plan and brief (`ideas/n1/PLAN.md`, `ideas/n1/BRIEF.md`).
 
+- 2026-12-06: 0.1.0 The first night released. The street, the clock, riding, paying, the Whistle, drifters, deputies, carpenters, barricades, sneaks, the star and Retry the night.
+
+- 2026-12-07: 0.2.0 The town released. Office levels, new plots, the Ranch and ranch hands, street lamps, lookouts, the stagecoach, five nights with bigger raids, twelve achievements, the sheriff puppet rig, the jackrabbit deputy and no sun string.
+
 ## Now
 
-- 0.1 The first night: the street, the clock, riding, paying, the Whistle, drifters, deputies, carpenters, barricades, sneaks, the star and Retry the night. Three build pieces (`P1_BRIEF.md` to `P3_BRIEF.md`).
+- Paused after 0.2.0 until BC has more tokens. Next is 0.3 The gang, with one more painted character (BC picks which).
 
 ## Asked for by BC, not built yet
 
-- The rest of the MVP in `ideas/n1/PLAN.md`: 0.2 The town, 0.3 The gang, 0.4 The railroad, 0.5 The look and 0.6 The hook.
+- The rest of the MVP in `ideas/n1/PLAN.md`: 0.3 The gang, 0.4 The railroad, 0.5 The look and 0.6 The hook.
+- 0.3 also makes the nights harder. In 0.1 the bot never lost on any level.
 
 ## Ideas to choose from (BC picks by number)
 
@@ -51,3 +56,10 @@ Updated 2026-12-05. BC decides the order. Plan: `ideas/n1/PLAN.md` at the repo r
 - 2026-12-06: look pick, style test 2. Flat cut-out wood figures, teal and indigo cardboard mesas and a felt street.
 - 2026-12-06: sheriff pick, option A. Later the same day BC: "i dont like the main character, we need to redesign this". He asked for new ideas, picked idea 1, an armadillo sheriff riding a roadrunner, and approved him in game ("Yes, keep going").
 - 2026-12-06: (earlier) option A. Backdrop: "Yes, use them" for the mesas and the street strip.
+- 2026-12-06: "Yes, publish 0.1.0". Released the same afternoon.
+- 2026-12-06: "Yes, write 0.2". The 0.2 brief and three build briefs are written.
+- 2026-12-06: "Yes, bigger raids now". 0.2 makes nights 2 to 5 bigger, sneaks only.
+- 2026-12-06: "the animation of the character needs to be improved. we need to add better images for each character. 1 in each release". Picks: a puppet rig for the sheriff and the deputy first, option 1, the jackrabbit. Piece P8 in 0.2.
+- 2026-12-06: the string over the sun goes ("i dont like it"). P8.
+- 2026-12-06: "complete the next release and release it to game shelf". Finish and ship 0.2, then pause.
+- 2026-12-07: "improve the animation in this release", scope "Sheriff and deputy". Polish added to P8: crouch, skid and dust, quick turn, hat tip on pay and a puff on whistle.
