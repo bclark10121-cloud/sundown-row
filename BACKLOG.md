@@ -1,6 +1,6 @@
 # Sundown Row: backlog
 
-Updated 2026-12-06. BC decides the order. Plan: `ideas/n1/PLAN.md` at the repo root.
+Updated 2026-12-09. BC decides the order. Plan: `ideas/n1/PLAN.md` at the repo root.
 
 ## Done
 
@@ -10,14 +10,15 @@ Updated 2026-12-06. BC decides the order. Plan: `ideas/n1/PLAN.md` at the repo r
 
 - 2026-12-07: 0.2.0 The town released. Office levels, new plots, the Ranch and ranch hands, street lamps, lookouts, the stagecoach, five nights with bigger raids, twelve achievements, the sheriff puppet rig, the jackrabbit deputy and no sun string.
 
+- 2026-12-09: 0.3.0 The gang released. Rammers with barrels, Snuffers that put out lamps, mixed raids, the dust cloud, the easy pack, Ease this night, the stagecoach from day 1, a strongbox a day, tumbleweed coins, the night edge, fifteen achievements, the cat sheriff on a penny-farthing, the painted tin outlaw sneak and a new start screen.
+
 ## Now
 
-- Paused after 0.2.0 until BC has more tokens. Next is 0.3 The gang, with one more painted character (BC picks which).
+- 0.3.0 shipped. Next is 0.4 The railroad, with one more painted character (BC picks which).
 
 ## Asked for by BC, not built yet
 
-- The rest of the MVP in `ideas/n1/PLAN.md`: 0.3 The gang, 0.4 The railroad, 0.5 The look and 0.6 The hook.
-- 0.3 also makes the nights harder. In 0.1 the bot never lost on any level.
+- The rest of the MVP in `ideas/n1/PLAN.md`: 0.4 The railroad, 0.5 The look and 0.6 The hook.
 
 ## Ideas to choose from (BC picks by number)
 
@@ -63,3 +64,6 @@ Updated 2026-12-06. BC decides the order. Plan: `ideas/n1/PLAN.md` at the repo r
 - 2026-12-06: the string over the sun goes ("i dont like it"). P8.
 - 2026-12-06: "complete the next release and release it to game shelf". Finish and ship 0.2, then pause.
 - 2026-12-07: "improve the animation in this release", scope "Sheriff and deputy". Polish added to P8: crouch, skid and dust, quick turn, hat tip on pay and a puff on whistle.
+- 2026-12-08: "move on to the next release of sundown row". Full 0.3 with the sneak bandit painted. Bandit pick: idea 1, the masked tin outlaw with a loot sack.
+- 2026-12-08: "I still dont like the main character. we need to redesign this before moving forward. We also need more ways to get coins early on to progress." Hero pick: idea 4, a tabby cat sheriff on a penny-farthing. Approved in game: "Yes, keep him". Coins: strongboxes out of town, tumbleweed coins and the stagecoach from day 1.
+- 2026-12-09: Shelf picture for 0.3.0: option 1, the Rammer's barrel.
