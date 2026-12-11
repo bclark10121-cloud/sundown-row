@@ -17,7 +17,6 @@ Updated 2026-12-11. BC decides the order. Plan: `ideas/n1/PLAN.md` at the repo r
 ## Now
 
 - 0.4.0 shipped. Next is 0.5 The look: painted art for the train and the Snuffer (one painted character each release).
-- The Game Shelf card picture is still the Rammer's barrel from 0.3. BC picks a new one from three options.
 - Open from the 0.4.0 gate: no person has played all ten nights by hand. The balance bot run is from before P17 (P17 changed no rule and no number).
 
 ## Asked for by BC, not built yet
