@@ -1,6 +1,6 @@
 # Sundown Row: backlog
 
-Updated 2026-12-09. BC decides the order. Plan: `ideas/n1/PLAN.md` at the repo root.
+Updated 2026-12-11. BC decides the order. Plan: `ideas/n1/PLAN.md` at the repo root.
 
 ## Done
 
@@ -12,13 +12,17 @@ Updated 2026-12-09. BC decides the order. Plan: `ideas/n1/PLAN.md` at the repo r
 
 - 2026-12-09: 0.3.0 The gang released. Rammers with barrels, Snuffers that put out lamps, mixed raids, the dust cloud, the easy pack, Ease this night, the stagecoach from day 1, a strongbox a day, tumbleweed coins, the night edge, fifteen achievements, the cat sheriff on a penny-farthing, the painted tin outlaw sneak and a new start screen.
 
+- 2026-12-11: 0.4.0 The railroad released. Ten nights, the toy train and the win, four new achievements (19), win stats on Records, the painted Rammer, more Reduce motion stills and the six fresh review fixes (P17).
+
 ## Now
 
-- 0.3.0 shipped. Next is 0.4 The railroad, with one more painted character (BC picks which).
+- 0.4.0 shipped. Next is 0.5 The look: painted art for the train and the Snuffer (one painted character each release).
+- The Game Shelf card picture is still the Rammer's barrel from 0.3. BC picks a new one from three options.
+- Open from the 0.4.0 gate: no person has played all ten nights by hand. The balance bot run is from before P17 (P17 changed no rule and no number).
 
 ## Asked for by BC, not built yet
 
-- The rest of the MVP in `ideas/n1/PLAN.md`: 0.4 The railroad, 0.5 The look and 0.6 The hook.
+- The rest of the MVP in `ideas/n1/PLAN.md`: 0.5 The look and 0.6 The hook.
 
 ## Ideas to choose from (BC picks by number)
 
