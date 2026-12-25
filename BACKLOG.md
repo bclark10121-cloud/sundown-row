@@ -20,17 +20,21 @@ Updated 2026-12-25. BC decides the order. Plan: `ideas/n1/PLAN.md` at the repo r
 
 - 2026-12-25: 0.6.1 Lost horseshoes released. Ten finds with clues and story lines, the Journal, the lucky board, the percent done, three stars, the achievement Lucky Ten (20), the painted prairie dog drifter (picked by BC) and two small fixes.
 
+- 2026-12-25: 0.6.2 Daily goals and levels released. Three goals a day, a daily gift, the sheriff's level, seventeen looks for the hat, bicycle, coat and lamp glow, the Looks page, the painted badger carpenter (picked by BC) and notes that show on the screen again.
+
 ## Now
 
-- Next: 0.6.2 Daily goals and levels, the last part of 0.6 The hook.
-- After 0.6, from the 2026-12-24 review: the late game. From day 6 there is little left to buy, and Greenhorn has almost no danger. Ideas: a third barricade level and one new thing to spend coins on.
+- 0.6 The hook is complete.
+- Next, when BC says so, from the 2026-12-24 review: the late game. From day 6 there is little left to buy, and Greenhorn has almost no danger. Ideas: a third barricade level and one new thing to spend coins on.
 - Open: no person has played all ten nights by hand.
 - Shared kit idea: the list page scrolls with a controller by itself. This game does it with a small helper of its own.
-- The next painted characters: the ranch hands and carpenters, then the stagecoach. They are still simple shapes.
+- Shared kit idea: the save writer on Windows. If another program holds the new file open at the wrong moment, the slot can read Empty until the next save, though the backup is there. Seen only in a forced test.
+- Shared kit idea: the note box can end up with no width when it joins a finished screen, so notes are drawn outside it. This game fixes it in its own code.
+- The next painted characters: the ranch hands, then the stagecoach. They are still simple shapes.
 
 ## Asked for by BC, not built yet
 
-- The rest of the MVP in `ideas/n1/PLAN.md`: daily goals and levels of 0.6 The hook.
+- Nothing open. The MVP in `ideas/n1/PLAN.md` is built.
 
 ## Ideas to choose from (BC picks by number)
 
