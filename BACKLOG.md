@@ -16,16 +16,20 @@ Updated 2026-12-24. BC decides the order. Plan: `ideas/n1/PLAN.md` at the repo r
 
 - 2026-12-24: 0.5.0 The look released. The painted town (office at three levels, barn, crates, planks, lamps, lookouts, signs, campfires, hideouts), the painted train and Snuffer, landscape only with the turn card, Steady raids between Greenhorn and Rough and the fresh review fixes.
 
+- 2026-12-24: 0.6.0 Music and title released. Start screen, day and night music, a wooden sound for every event, the title font Rye, a Credits page and the Menu button closes an open talk box first. Picks by BC: Cattails, Hillbilly Swing, Southern Gothic, Rye and Wooden toy box.
+
 ## Now
 
-- Next, from the 2026-12-24 review, BC's pick: the late game. From day 6 there is little left to buy, and Greenhorn has almost no danger. Ideas: a third barricade level and one new thing to spend coins on.
+- Next in 0.6 The hook, split in three (BC picked music first): 0.6.1 Lost horseshoes (ten finds with journal lines, completion and three stars), then 0.6.2 Daily goals and levels.
+- After 0.6, from the 2026-12-24 review: the late game. From day 6 there is little left to buy, and Greenhorn has almost no danger. Ideas: a third barricade level and one new thing to spend coins on.
 - Open: no person has played all ten nights by hand.
-- Small fixes: the Menu button over an open talk box opens the Menu on top of it, and the day one check writes over slot 1 on the test PC.
+- Small fix: on a first visit the name's S touches the sheriff's hat on the start screen.
+- Small fix: the day one check writes over slot 1 on the test PC.
 - The next painted characters: the drifters, townsfolk, ranch hands and carpenters, then the stagecoach. They are still simple shapes.
 
 ## Asked for by BC, not built yet
 
-- The rest of the MVP in `ideas/n1/PLAN.md`: 0.6 The hook.
+- The rest of the MVP in `ideas/n1/PLAN.md`: the horseshoes, daily goals and levels of 0.6 The hook.
 
 ## Ideas to choose from (BC picks by number)
 
