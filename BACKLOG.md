@@ -1,6 +1,6 @@
 # Sundown Row: backlog
 
-Updated 2026-12-24. BC decides the order. Plan: `ideas/n1/PLAN.md` at the repo root.
+Updated 2026-12-25. BC decides the order. Plan: `ideas/n1/PLAN.md` at the repo root.
 
 ## Done
 
@@ -18,18 +18,19 @@ Updated 2026-12-24. BC decides the order. Plan: `ideas/n1/PLAN.md` at the repo r
 
 - 2026-12-24: 0.6.0 Music and title released. Start screen, day and night music, a wooden sound for every event, the title font Rye, a Credits page and the Menu button closes an open talk box first. Picks by BC: Cattails, Hillbilly Swing, Southern Gothic, Rye and Wooden toy box.
 
+- 2026-12-25: 0.6.1 Lost horseshoes released. Ten finds with clues and story lines, the Journal, the lucky board, the percent done, three stars, the achievement Lucky Ten (20), the painted prairie dog drifter (picked by BC) and two small fixes.
+
 ## Now
 
-- Next in 0.6 The hook, split in three (BC picked music first): 0.6.1 Lost horseshoes (ten finds with journal lines, completion and three stars), then 0.6.2 Daily goals and levels.
+- Next: 0.6.2 Daily goals and levels, the last part of 0.6 The hook.
 - After 0.6, from the 2026-12-24 review: the late game. From day 6 there is little left to buy, and Greenhorn has almost no danger. Ideas: a third barricade level and one new thing to spend coins on.
 - Open: no person has played all ten nights by hand.
-- Small fix: on a first visit the name's S touches the sheriff's hat on the start screen.
-- Small fix: the day one check writes over slot 1 on the test PC.
-- The next painted characters: the drifters, townsfolk, ranch hands and carpenters, then the stagecoach. They are still simple shapes.
+- Shared kit idea: the list page scrolls with a controller by itself. This game does it with a small helper of its own.
+- The next painted characters: the ranch hands and carpenters, then the stagecoach. They are still simple shapes.
 
 ## Asked for by BC, not built yet
 
-- The rest of the MVP in `ideas/n1/PLAN.md`: the horseshoes, daily goals and levels of 0.6 The hook.
+- The rest of the MVP in `ideas/n1/PLAN.md`: daily goals and levels of 0.6 The hook.
 
 ## Ideas to choose from (BC picks by number)
 
