@@ -1,24 +1,13 @@
 # Credits
 
-Sundown Row is an original game. <What is original and built in code.> No personal names here (G1.11).
-
-## Music (found through the Patch.gg asset library)
-
-- "<Track>" by <Artist>. <Source link>
-  Licensed <licence>. <Licence link>
-  Changes: <re-encoded to Ogg Vorbis, trimmed>
-
-## Sounds (found through the Patch.gg asset library)
-
-- <Sound> by <Maker>. <Source link>
-  Licensed <licence>. <Licence link>
+Sundown Row is an original game. No personal names here (G1.11).
 
 ## Made for this game
 
-- <Sounds made by tools/common/make_sfx.py, models built in code>
-- The style reference, the hero (an armadillo sheriff on a roadrunner, which replaced a rocking horse sheriff), the cardboard mesas and the felt street strip were made for Sundown Row with Nano Banana Pro (Google Gemini) from original prompts on 2026-12-06. They were cut out with `art_src/cut_art.py` and sized for the game with `tools/make_art.py`.
-- The sky, the paper sun and the paper moon are drawn in code.
+- Pictures: the cat sheriff on his penny-farthing, the jackrabbit deputy, the wind-up bandits, the buildings, the train, the cardboard mesas and the felt street were made for Sundown Row with Nano Banana Pro (Google Gemini) from original prompts. They were cut out and sized for the game with `art_src/cut_art.py` and `tools/make_art.py`. Our own.
+- The sky, the paper sun and moon, the townsfolk, the stagecoach and the start screen scene are drawn in code. Our own.
+- Sound effects and the stand-in title music: made in code. Our own.
 
 ## Tools
 
-- Godot Engine 4.6. https://godotengine.org (MIT licence)
+- Godot Engine 4.7. https://godotengine.org (MIT licence)

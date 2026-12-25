@@ -1,6 +1,6 @@
 # Sundown Row: backlog
 
-Updated 2026-12-11. BC decides the order. Plan: `ideas/n1/PLAN.md` at the repo root.
+Updated 2026-12-24. BC decides the order. Plan: `ideas/n1/PLAN.md` at the repo root.
 
 ## Done
 
@@ -14,14 +14,18 @@ Updated 2026-12-11. BC decides the order. Plan: `ideas/n1/PLAN.md` at the repo r
 
 - 2026-12-11: 0.4.0 The railroad released. Ten nights, the toy train and the win, four new achievements (19), win stats on Records, the painted Rammer, more Reduce motion stills and the six fresh review fixes (P17).
 
+- 2026-12-24: 0.5.0 The look released. The painted town (office at three levels, barn, crates, planks, lamps, lookouts, signs, campfires, hideouts), the painted train and Snuffer, landscape only with the turn card, Steady raids between Greenhorn and Rough and the fresh review fixes.
+
 ## Now
 
-- 0.4.0 shipped. Next is 0.5 The look: painted art for the train and the Snuffer (one painted character each release).
-- Open from the 0.4.0 gate: no person has played all ten nights by hand. The balance bot run is from before P17 (P17 changed no rule and no number).
+- Next, from the 2026-12-24 review, BC's pick: the late game. From day 6 there is little left to buy, and Greenhorn has almost no danger. Ideas: a third barricade level and one new thing to spend coins on.
+- Open: no person has played all ten nights by hand.
+- Small fixes: the Menu button over an open talk box opens the Menu on top of it, and the day one check writes over slot 1 on the test PC.
+- The next painted characters: the drifters, townsfolk, ranch hands and carpenters, then the stagecoach. They are still simple shapes.
 
 ## Asked for by BC, not built yet
 
-- The rest of the MVP in `ideas/n1/PLAN.md`: 0.5 The look and 0.6 The hook.
+- The rest of the MVP in `ideas/n1/PLAN.md`: 0.6 The hook.
 
 ## Ideas to choose from (BC picks by number)
 
@@ -70,3 +74,4 @@ Updated 2026-12-11. BC decides the order. Plan: `ideas/n1/PLAN.md` at the repo r
 - 2026-12-08: "move on to the next release of sundown row". Full 0.3 with the sneak bandit painted. Bandit pick: idea 1, the masked tin outlaw with a loot sack.
 - 2026-12-08: "I still dont like the main character. we need to redesign this before moving forward. We also need more ways to get coins early on to progress." Hero pick: idea 4, a tabby cat sheriff on a penny-farthing. Approved in game: "Yes, keep him". Coins: strongboxes out of town, tumbleweed coins and the stagecoach from day 1.
 - 2026-12-09: Shelf picture for 0.3.0: option 1, the Rammer's barrel.
+- 2026-12-24: "Paint the town first", over fixing the late game first. Art approved the same day: "Town yes, Snuffer 1".
